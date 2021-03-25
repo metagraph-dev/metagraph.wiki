@@ -1,1 +1,3 @@
-Main page for Metagraph
+Metagraph Wiki
+
+[[Status Dashboard|Status-Dashboard]]
